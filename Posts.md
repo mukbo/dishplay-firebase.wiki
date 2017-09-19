@@ -1,15 +1,15 @@
-| key          | type| description|
+| Attribute         | Type| Description|
 | ------------- |:-------------:|:-------------:| 
-| user_id      | string | |
-| rest_id      | string | |
-| dish_id      | string | |
-| deleted      | boolean| |
-| image_url    | string | |
-| thumb_url    | string | |
-| public       | boolean | |
-| rating   | integer | |
-| review       | string | |
-| created_timestamp       | integer | |
-| updated_timestamp       | integer | |
+| user_id      | String | |
+| rest_id      | String | |
+| dish_id      | String | |
+| deleted      | Boolean| |
+| image_url    | String | |
+| thumb_url    | String | |
+| public       | Boolean | |
+| rating   | Integer | |
+| review       | String | |
+| created_timestamp       | Integer | |
+| updated_timestamp       | Integer | |
 
 
