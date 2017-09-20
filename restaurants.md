@@ -5,8 +5,8 @@
 | thumb_url     | String | |
 | phone_number | String| |
 | cuisines | String | |
-| review_count | Integer | |
-| rating_avg | Float | |
+| rating_count | Integer | |
+| rating_sum | Integer | |
 
 
 
