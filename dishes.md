@@ -7,6 +7,8 @@
 | currency| String| |
 | rating_count   | Integer| |
 | rating_sum | Integer| |
+| created_timestamp | Integer | |
+| updated_timestamp | Integer | |
 
 
 
