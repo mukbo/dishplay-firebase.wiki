@@ -1,3 +1,5 @@
+When creating dish, provide rest_id, name, type, price, currency.
+
 | Attribute         | Type| Description|
 | ------------- |:-------------:|:-------------:| 
 | rest_id      | String | |
