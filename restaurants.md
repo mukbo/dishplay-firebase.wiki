@@ -10,6 +10,8 @@
 | rating_sum | Integer | | |
 | cuisines | String | | :heavy_check_mark:|
 | phone_number | String | | :heavy_check_mark:|
+| created_timestamp | Integer | | |
+| updated_timestamp | Integer | | |
 
 _geoloc
 
