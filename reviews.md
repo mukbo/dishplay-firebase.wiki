@@ -8,7 +8,7 @@
 | thumb_url    | String | |
 | public       | Boolean | |
 | rating   | Integer | |
-| review       | String | |
+| text       | String | |
 | created_timestamp       | Integer | |
 | updated_timestamp       | Integer | |
 
