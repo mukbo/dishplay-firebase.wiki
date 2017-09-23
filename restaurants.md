@@ -6,8 +6,8 @@
 | _geoloc | Object | | |
 | thumb | String | | |
 | photos_url | String | | :heavy_check_mark:|
-| rating_count | Integer | | N|
-| rating_sum | Integer | | N|
+| rating_count | Integer | | |
+| rating_sum | Integer | | |
 | cuisines | String | | :heavy_check_mark:|
 | phone_number | String | | :heavy_check_mark:|
 
