@@ -1,12 +1,22 @@
+| Attribute         | Type| Description| Necessary|
+| ------------- |:-------------:|:-------------:| :-------------:| 
+| name      | String | | :heavy_check_mark:|
+| url      | String | | :heavy_check_mark:|
+| address | String | | :heavy_check_mark:|
+| _geoloc | Object | | |
+| thumb | String | | |
+| photos_url | String | | :heavy_check_mark:|
+| rating_count | Integer | | N|
+| rating_sum | Integer | | N|
+| cuisines | String | | :heavy_check_mark:|
+| phone_number | String | | :heavy_check_mark:|
+
+_geoloc
+
 | Attribute         | Type| Description|
 | ------------- |:-------------:|:-------------:| 
-| name      | String | |
-| homepage_url      | String | |
-| thumb_url     | String | |
-| phone_number | String| |
-| cuisines | String | |
-| rating_count | Integer | |
-| rating_sum | Integer | |
+| lat | Float | |
+| lng | Float | |
 
 
 
