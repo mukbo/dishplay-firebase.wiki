@@ -1,18 +1,19 @@
 When creating dish, provide rest_id, name, type, price, currency.
 
-| Attribute         | Type| Description|
-| ------------- |:-------------:|:-------------:| 
-| rest_id      | String | |
-| rest_name      | String | |
-| name      | String | |
-| type      | String| |
-| thumbnail_url      | String| |
-| price | Float| |
-| currency| String| |
-| rating_count   | Integer| |
-| rating_sum | Integer| |
-| created_timestamp | Integer | |
-| updated_timestamp | Integer | |
+| Attribute         | Type| Description| Necessary|
+| ------------- |:-------------:|:-------------:|:-------------:| 
+| rest_id      | String | | :heavy_check_mark: |
+| rest_name      | String | | |
+| name      | String | | :heavy_check_mark:|
+| type      | String| | :heavy_check_mark:|
+| thumbnail_url      | String| | |
+| price | Float| | :heavy_check_mark:|
+| currency| String| | |
+| rating_count   | Integer| | |
+| rating_sum | Integer| | |
+| created_timestamp | Integer | | |
+| updated_timestamp | Integer | | |
+| text | String | | :heavy_check_mark:|
 
 
 
