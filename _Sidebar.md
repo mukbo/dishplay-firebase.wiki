@@ -7,5 +7,6 @@ Data Structure
 * [restDishes](https://github.com/mukbo/dishplay-firebase/wiki/restDishes)
 * [restReviews](https://github.com/mukbo/dishplay-firebase/wiki/restReviews)
 * [dishReviews](https://github.com/mukbo/dishplay-firebase/wiki/dishReviews)
+* [userSearches](https://github.com/mukbo/dishplay-firebase/wiki/userSearches)
 
 
