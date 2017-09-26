@@ -12,7 +12,6 @@
 | phone_number | String | | :heavy_check_mark:|
 | created_timestamp | Integer | | |
 | updated_timestamp | Integer | | |
-| text | String | | |
 
 _geoloc
 
