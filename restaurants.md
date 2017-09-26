@@ -4,7 +4,7 @@
 | url      | String | | :heavy_check_mark:|
 | address | String | | :heavy_check_mark:|
 | _geoloc | Object | | |
-| thumb | String | | |
+| thumb_url | String | | |
 | photos_url | String | | :heavy_check_mark:|
 | rating_count | Integer | | |
 | rating_sum | Integer | | |
